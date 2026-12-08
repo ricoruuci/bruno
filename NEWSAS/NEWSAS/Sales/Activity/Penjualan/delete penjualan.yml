@@ -1,0 +1,22 @@
+info:
+  name: delete penjualan
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/penjualan"
+  body:
+    type: json
+    data: |-
+      {
+          "saleid" : "SAS.26.03.028"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

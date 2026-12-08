@@ -1,0 +1,25 @@
+info:
+  name: get txnkkbb cari nota
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{API_URL}}/txnkkbb/cari-nota"
+  body:
+    type: json
+    data: |-
+      {
+        // fgtrans = KK, KM, BK, BM, ARB, ARK, APB, APK, JU
+        "fgtrans" : "APB",
+        "actor": "SB049",
+        "transdate" : "20261231"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

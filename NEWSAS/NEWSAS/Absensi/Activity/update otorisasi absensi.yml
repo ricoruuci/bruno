@@ -9,9 +9,17 @@ http:
   body:
     type: json
     data: |-
-      { 
-          "id" : 12003,
-          "fgoto" : "X"
+      {
+          "data" : [
+            { 
+              "id" : 12003,
+              "fgoto" : "Y"
+            },
+            { 
+              "id" : 12002,
+              "fgoto" : "Y"
+            }
+          ]
       }
   auth: inherit
 

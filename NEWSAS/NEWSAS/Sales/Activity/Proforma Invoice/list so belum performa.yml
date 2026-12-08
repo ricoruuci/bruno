@@ -1,0 +1,25 @@
+info:
+  name: list so belum performa
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{API_URL}}/list-so-blm-performa"
+  body:
+    type: json
+    data: |-
+      {
+          "transdate" : "20260313",
+          "custid" : "1Tech",
+          "soidkeyword" : "",
+          "custnamekeyword" : ""  
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

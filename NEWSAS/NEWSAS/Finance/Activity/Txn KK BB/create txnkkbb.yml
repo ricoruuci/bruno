@@ -1,0 +1,41 @@
+info:
+  name: create txnkkbb
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{API_URL}}/txnkkbb"
+  body:
+    type: json
+    data: |-
+      {
+          //fgtrans = KK, KM, BK, BM, ARB, ARK, APB, APK, JU
+          "fgtrans": "KM",
+          "transdate": "20260525",
+          "actor": "RICO",
+          "note": "TES",
+          "bankid": "",
+          "total": "200000.0000",
+          "detail": [
+              {
+                  "note": "AP-SAS/23/01/0003",
+                  "amount": "200000.0000",
+                  "rekeningid": "123000.0001",
+                  /*
+                    fgtrans = D, K
+                    fgtrans KM, BM, ARB, ARK default = K
+                    fgtrans BK, KK, APB, APK, JU default = D
+                  */
+                  "jenis" : "K"
+              }
+          ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

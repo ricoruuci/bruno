@@ -1,0 +1,22 @@
+info:
+  name: delete sales
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/sales"
+  body:
+    type: json
+    data: |-
+      {
+         "salesid" : "S002"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

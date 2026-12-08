@@ -1,0 +1,22 @@
+info:
+  name: delete group
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/group"
+  body:
+    type: json
+    data: |-
+      {
+          "groupid" : "1A00"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

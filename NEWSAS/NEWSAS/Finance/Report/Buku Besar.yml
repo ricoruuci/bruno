@@ -11,8 +11,8 @@ http:
     data: |-
       {
           "rekeningid": "",
-          "dari" : 20250101,
-          "sampai" : 20250411
+          "dari" : 20260101,
+          "sampai" : 20260411
       }
   auth: inherit
 
@@ -21,3 +21,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

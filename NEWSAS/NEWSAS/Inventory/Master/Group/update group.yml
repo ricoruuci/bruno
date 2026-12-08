@@ -1,0 +1,23 @@
+info:
+  name: update group
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/group"
+  body:
+    type: json
+    data: |-
+      {
+          "groupid" : "1A00",
+          "groupname" : "BARU"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

@@ -9,15 +9,12 @@ http:
   body:
     type: json
     data: |+
-      
-
-
-      // {"token":"LhWLbLUkjeN8aePHhxqR","to":"6285322991179",
-       
-      //  "message":"bob lagi ngapain lu"}
-
-
-      {"token":"FrqBkS1vWALEZ4YCLN3y","to":"628119722305","message":"tes"}
+      // fonnte
+      { 
+          "token":"FrqBkS1vWALEZ4YCLN3y",
+          "to":"628119722305",
+          "message":"tes"
+      }
 
   auth: inherit
 

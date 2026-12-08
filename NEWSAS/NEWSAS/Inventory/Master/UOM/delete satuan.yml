@@ -1,0 +1,22 @@
+info:
+  name: delete satuan
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/satuan"
+  body:
+    type: json
+    data: |-
+      {
+          "uomid" : "31OO"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

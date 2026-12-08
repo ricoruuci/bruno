@@ -1,0 +1,22 @@
+info:
+  name: delete klaim budget sales
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/klaimbudgetsales"
+  body:
+    type: json
+    data: |-
+      {
+          "voucherid": "PC/SAS/26/32/0001"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

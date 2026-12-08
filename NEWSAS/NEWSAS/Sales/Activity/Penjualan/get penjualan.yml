@@ -1,0 +1,42 @@
+info:
+  name: get penjualan
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{API_URL}}/penjualan"
+  body:
+    type: json
+    data: |-
+      {
+          "saleid": "SAS.26.10.141",
+          //fgtampil= Y,T
+          "fgtampil" : "Y",
+          //fgform= AR, DP
+          "fgform" : "DP",
+        
+          "dari" : "20240101",
+          "sampai" : "20261231",
+          "saleidkeyword" : "",
+          "soidkeyword" : "",
+          "namakeyword" : "",
+          "custidkeyword" : "",
+          "custnamekeyword" : "",
+          "salesidkeyword" : "",
+          "salesnamekeyword" : "",
+          "nopikeyword" : "",
+          "taxidkeyword" : "",
+          "pocustkeyword" : "",
+          "pekerjaankeyword" : "",
+          //sortby=dateold,datenew,id
+          "sortby" : "dateold"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

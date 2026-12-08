@@ -17,7 +17,7 @@ config:
 request:
   auth:
     type: bearer
-    token: 42194|BJG1IJFnFcTUeO18IifkbIFETbyyLur0AJAqyKvV3a908812
+    token: 45041|629kfjXEiLVYLYkK8utNIbynXCaSEvTALVhF94k0cf27186c
   variables:
     - name: API_URL
       value: http://sas-backend-v2:3026/api

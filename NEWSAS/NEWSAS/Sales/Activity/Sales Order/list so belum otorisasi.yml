@@ -1,0 +1,28 @@
+info:
+  name: list so belum otorisasi
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{API_URL}}/list-so-blm-otorisasi"
+  body:
+    type: json
+    data: |-
+      {
+          "soidkeyword" : "",
+          "custidkeyword" : "",
+          "custnamekeyword" : "",
+          "salesidkeyword" : "",
+          "salesnamekeyword" : "",
+          //sortby = old,new
+          "sortby" : "old"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
