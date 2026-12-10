@@ -1,7 +1,7 @@
 info:
-  name: Pengajuan Bagasi
+  name: create pengajuan bagasi
   type: http
-  seq: 1
+  seq: 2
 
 http:
   method: POST
@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {   
-          "transdate" : "2026-03-25",
+          "transdate" : "20260325",
           "salesid" : "1TECH",
           "up" : "tes up",
           "namarekening" : "tes nama rek",
@@ -31,3 +31,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

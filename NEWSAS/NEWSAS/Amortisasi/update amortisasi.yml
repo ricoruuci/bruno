@@ -1,0 +1,39 @@
+info:
+  name: update amortisasi
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/amortisasi"
+  body:
+    type: json
+    data: |-
+      {
+        "notaid": "AMO.250185",
+        "itemname" : "TEST ASET",
+        "itemid" : "",
+        "purchaseid" : "",
+        "snid" : "serial-number",
+        "tgl_beli" : "20260101",
+        "buy_price" : 60000000,
+        "total_penyusutan" : 0,
+        "nilai_buku" : 60000000,
+        "lama_susut" : 12,
+        "nilai_penyusutan" : 5000000,
+        //fg_active= all,Y,T
+        "fg_active" : "Y",
+        //fg_barang= BB,BY
+        "fg_barang" : "BB",
+        "tglberhenti" : "",
+        "rekening_beban" : "610000.0054",
+        "rekening_akumulasi" : "160000.0003"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

@@ -1,16 +1,16 @@
 info:
-  name: Pengajuan Bagasi_1
+  name: delete penawaran
   type: http
-  seq: 1
+  seq: 4
 
 http:
   method: DELETE
-  url: "{{API_URL}}/pengajuanbagasi"
+  url: "{{API_URL}}/klaimkomisi"
   body:
     type: json
     data: |-
       {
-          "transid" : "PKB/2024/0001"
+          "transid": "NKK/26/0001"
       }
   auth: inherit
 
@@ -19,3 +19,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

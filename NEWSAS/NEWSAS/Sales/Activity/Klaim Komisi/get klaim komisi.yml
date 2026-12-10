@@ -1,0 +1,30 @@
+info:
+  name: get klaim komisi
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{API_URL}}/klaimkomisi"
+  body:
+    type: json
+    data: |-
+      {
+          "transid" : "NKK/T/2026/018",
+          
+          "dari" :20261001,
+          "sampai" :20261016,
+          "transidkeyword" : "",
+          "salesidkeyword" : "",
+          "salesnamekeyword" : "",
+          //sortby : old, new
+          "sortby" : "old"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

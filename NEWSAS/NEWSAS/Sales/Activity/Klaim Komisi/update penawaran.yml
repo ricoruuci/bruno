@@ -1,0 +1,46 @@
+info:
+  name: update penawaran
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/klaimkomisi"
+  body:
+    type: json
+    data: |-
+      {
+        "transid": "NKK/26/0001",
+        "transdate" : "20261210",
+        //bulan= 01,02,03,...,12 (default dari tgl transaksi)
+        "bulan" : "12",
+        "tahun" : "2026",
+        "salesid" : "R003",
+        "note" : "",
+        "detail": [
+          {
+            //kode = 2 (LBS) 3 (CBI)
+            "kode": "3",
+            "saleid": "1Tech.26.09.0012",
+            "itemid": "99.999.023",
+            "qty": "1.0000",
+            "price": "3000000.0000",
+            "modal": ".0000",
+            "bagasi": ".0000",
+            "total_margin": "3000000.0000",
+            "total_bagasi": ".0000",
+            "total_margin_bersih": "3000000.0000",
+            "komisi": "20.0000",
+            "custid": "CNP213",
+            "komisiacc": ".0000"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

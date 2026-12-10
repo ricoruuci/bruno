@@ -1,0 +1,22 @@
+info:
+  name: reject klaim komisi
+  type: http
+  seq: 8
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/reject-klaim-komisi"
+  body:
+    type: json
+    data: |-
+      {
+        "transid": "NKK/26/0002"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

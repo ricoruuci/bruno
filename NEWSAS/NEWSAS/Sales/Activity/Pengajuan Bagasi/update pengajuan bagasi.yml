@@ -1,7 +1,7 @@
 info:
-  name: Pengajuan Bagasi_2
+  name: update pengajuan bagasi
   type: http
-  seq: 1
+  seq: 3
 
 http:
   method: PATCH
@@ -11,7 +11,7 @@ http:
     data: |-
       {   
           "transid" : "PKB/2026/0038",
-          "transdate" : "2026-03-25",
+          "transdate" : "20260325",
           "salesid" : "1TECH",
           "up" : "tes up",
           "namarekening" : "tes nama rek",
@@ -32,3 +32,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

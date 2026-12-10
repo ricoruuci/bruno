@@ -1,16 +1,16 @@
 info:
-  name: Submit Klaim Bagasi
+  name: delete biaya so
   type: http
-  seq: 8
+  seq: 4
 
 http:
-  method: PATCH
-  url: "{{API_URL}}/pengajuanbagasi/submit"
+  method: DELETE
+  url: "{{API_URL}}/biayaso"
   body:
     type: json
     data: |-
-      {   
-          "transid" : "PKB/2026/0038"
+      {
+          "transid": "BSO/2026/0031"
       }
   auth: inherit
 
@@ -19,3 +19,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true
