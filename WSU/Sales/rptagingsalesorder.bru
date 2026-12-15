@@ -1,0 +1,18 @@
+meta {
+  name: rptagingsalesorder
+  type: http
+  seq: 30
+}
+
+get {
+  url: {{API_URL}}/rptagingsalesorder
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "dari" : "20260501",
+    "sampai" : "20260730"
+  }
+}
