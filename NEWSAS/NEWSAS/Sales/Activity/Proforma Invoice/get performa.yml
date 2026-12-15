@@ -1,0 +1,30 @@
+info:
+  name: get performa
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{API_URL}}/performa"
+  body:
+    type: json
+    data: |-
+      {
+        //"performaid": "PI-SAS/26/01/001",
+        "dari": "20210101",
+        "sampai": "20260226",
+        "custidkeyword": "",
+        "custnamekeyword": "",
+        //sortby = old,new
+        "sortby": "old",
+        "performaidkeyword": "",
+        "soidkeyword": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

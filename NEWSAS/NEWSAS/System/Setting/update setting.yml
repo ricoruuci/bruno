@@ -48,7 +48,7 @@ http:
         "rek_laba_aset": "420000.0001",
         "rek_piutang_aset": "121000.0001",
         
-        "nama" : "Daniel - Direktur",
+        "nama_direktur" : "Daniel - Direktur",
         "ppn" : "11",
         "lock_date" : "20261230",
         "bank_id" : "YUYU",
@@ -56,7 +56,9 @@ http:
         "your_token" : "FrqBkS1vWALEZ4YCLN3y",
         "cc_email" : "daniel@satu-tech.com; finance@satu-tech.com; yunda@satu-tech.com",
         "bcc_email" : " ",
-        "potongan" : "0.9"
+        "potongan" : "0.9",
+        "foto_ttd" : "",
+        "logo_company" : ""
       }
   auth: inherit
 

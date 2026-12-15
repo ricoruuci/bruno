@@ -1,0 +1,22 @@
+info:
+  name: delete biaya so
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/biayaso"
+  body:
+    type: json
+    data: |-
+      {
+          "transid": "BSO/2026/0031"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

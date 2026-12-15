@@ -1,0 +1,22 @@
+info:
+  name: delete pengajuan bagasi
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/pengajuanbagasi"
+  body:
+    type: json
+    data: |-
+      {
+          "transid" : "PKB/2026/0038"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

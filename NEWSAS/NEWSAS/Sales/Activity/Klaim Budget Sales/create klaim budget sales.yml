@@ -1,0 +1,39 @@
+info:
+  name: create klaim budget sales
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{API_URL}}/klaimbudgetsales"
+  body:
+    type: json
+    data: |-
+      {
+        "transdate": "20260325",
+        "custname": "1 Tech",
+        "salesid": "1tech",
+        "note": "123",
+        "detail": [
+          {
+            "transdate": "20260325",
+            "note": "PN : ST16000VE002",
+            "estimasiproject": "1",
+            "jumlah": "7009009.0090"
+          },
+          {
+            "transdate": "20260325",
+            "note": "PN : ST16000VE002",
+            "estimasiproject": "2",
+            "jumlah": "150000.0090"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

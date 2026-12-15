@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "poid" : "SAS/PO/2602/0087",
+        "poid" : "SAS/PO/2602/0086",
         "transdate": "20260203",
         "currid": "IDR",
         "suppid": "SP141",

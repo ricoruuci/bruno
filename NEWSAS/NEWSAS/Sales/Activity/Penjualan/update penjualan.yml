@@ -1,0 +1,82 @@
+info:
+  name: update penjualan
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/penjualan"
+  body:
+    type: json
+    data: |-
+      {
+        "saleid": "SAS.26.03.145",
+        //fgform= AR,DP  
+        "fgform" : "AR",
+        "soid" : "SO2026030034",
+        "transdate" : "20260309",
+        //nomor performa harus diisi jika fgform=DP
+        "nopi" : "", 
+        "pocust" : "po customer",
+        "custid" : "CNP403",
+        "nama" : "ilham",
+        "alamat" : "JAKARTA",
+        "salesid" : "D013",
+        "taxid" : ".005-24.78458946",
+        "kodenitku" : "000000",
+        "note" : "keterangan biasa",
+        "pekerjaan" : "biasanya nama project",
+        "nosp" : "",
+        "tglsp" : "",
+        "term" : 30,
+        //fgtax = Y,T
+        "fgtax" : "Y",
+        "nilaitax" : 11,
+        "dp" : 0,
+        //fgsn = T,Y
+        "fgsn" : "T",
+        //fgkoma = Y,T
+        "fgkoma" : "Y",
+        "rek_piutang_dagang" : "120000.0001",  
+        "rek_penjualan" : "410000.0001",
+        "rek_ppn_keluaran" : "220000.0001",
+        "rek_persediaan" : "140000.0001",
+        "rek_hpp" : "510000.0001",
+        "detail" : [
+          {
+            "itemid" : "10.156.042",
+            "itemname" : "APPLE MACBOOK PRO 14 INCH M5",
+            "qty" : 2,
+            "price" : 15000000,
+            "bagasi" : 5000000,
+            "modal" : 13000000,
+            "uomid" : "unit",
+            "note" : "spesifikasi",
+            //fgtampil= Y,T
+            "fgtampil" : "Y",
+            //fgpph= P,A
+            "fgpph" : "P",
+            "pph" : 2,
+            "detailsn" : [
+              {
+                "snid" : "sn001",
+                "purchaseid" : "1Tech/GR/2101/0059",
+                "modal" : 12500000
+              },
+              {
+                "snid" : "sn002",
+                "purchaseid" : "1Tech/GR/2101/0059",
+                "modal" : 13500000
+              }
+            ]
+          }
+        ]    
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

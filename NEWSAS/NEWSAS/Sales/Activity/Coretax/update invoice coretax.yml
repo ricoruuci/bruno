@@ -1,0 +1,24 @@
+info:
+  name: update invoice coretax
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/coretax-update-invoice"
+  body:
+    type: json
+    data: |
+      {
+        "saleid": ["SAS.26.11.083","SAS.26.11.084"],
+        //fgupload= Y,T
+        "fgupload": "Y"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

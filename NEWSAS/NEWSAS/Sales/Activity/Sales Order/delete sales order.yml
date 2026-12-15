@@ -1,0 +1,22 @@
+info:
+  name: delete sales order
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{API_URL}}/salesorder"
+  body:
+    type: json
+    data: |-
+      {
+          "soid": "SO2026020062"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

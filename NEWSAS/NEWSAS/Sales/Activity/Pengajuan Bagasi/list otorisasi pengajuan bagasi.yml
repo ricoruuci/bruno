@@ -1,0 +1,24 @@
+info:
+  name: list otorisasi pengajuan bagasi
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{API_URL}}/list-otorisasi-pengajuan-bagasi"
+  body:
+    type: json
+    data: |-
+      {
+          "transidkeyword" : "",
+          "salesidkeyword" : "",
+          "salesnamekeyword" : "",
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

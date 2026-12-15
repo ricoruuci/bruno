@@ -1,0 +1,53 @@
+info:
+  name: create sales
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{API_URL}}/sales"
+  body:
+    type: json
+    data: |-
+      {
+          "salesname" : "salesnaamea",
+          "tglgabung" : "20240610",
+          "jabatan" : "jabatan",
+          "address" : "address",
+          "telp" : "telp",
+          "hp" : "hp",
+          "email" : "email",
+          "note" : "note",
+          "uangmakan" : 0,
+          //fgactive : 1=active, 0=tidak aktif, 2=isidentil
+          "fgactive" : 1,
+          //pot bagasi input range 0-1
+          "potbagasi" : 0.9, 
+          "rekeningum" : "611000.0010",
+          "rekeningbpt" : "611000.0004",
+          "rekeningsvc" : "611000.0008",
+          "rekeningjamuan" : "611000.0006",
+          "rekeningtunjangan" : "611000.0003",
+          "rekeninglembur" : "611000.0009",
+          "rekeningpulsa" : "611000.0005",
+          "komisi" : 10,
+          //fgclaim : T,Y
+          "fgclaim" : "T",
+          //fgitemcom : T,Y
+          "fgitemcom" : "T",
+          "fgbiayapt" : "SAS",
+          "detail_komisi" : [
+            {
+              "itemid" : "88.999.001",
+              "komisi" : 10
+            }
+          ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

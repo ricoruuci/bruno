@@ -1,0 +1,22 @@
+info:
+  name: reject pengajuan bagasi
+  type: http
+  seq: 9
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/reject-pengajuan-bagasi"
+  body:
+    type: json
+    data: |-
+      {   
+          "transid" : "PKB/2026/0153"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

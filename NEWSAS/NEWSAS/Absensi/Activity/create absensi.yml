@@ -11,7 +11,7 @@ http:
     data: |2+
        {
            "salesid" : "R002",
-           "transdate" : "20261020",
+           "transdate" : "20261022",
            //fgabsen = K (Kantor), L (customer), D (onfield), X (others)
            "fgabsen" : "K",
            "keterangan" : "coba",

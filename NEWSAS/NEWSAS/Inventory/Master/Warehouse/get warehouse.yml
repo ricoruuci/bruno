@@ -1,0 +1,24 @@
+info:
+  name: get warehouse
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{API_URL}}/gudang"
+  body:
+    type: json
+    data: |-
+      {
+          "warehouseid" : "01GU",
+          "warehouseidkeyword" : "",
+          "warehousenamekeyword" : ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

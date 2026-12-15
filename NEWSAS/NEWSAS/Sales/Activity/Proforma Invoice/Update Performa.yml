@@ -1,5 +1,5 @@
 info:
-  name: Update Performa
+  name: update performa
   type: http
   seq: 3
 
@@ -10,14 +10,17 @@ http:
     type: json
     data: |-
       {
-          "performaid" : "PI-SAS/26/03/005",
+          "performaid" : "PI-SAS/26/03/008",
           "soid": "SOM/202505/0021",
           "custid": "1Tech",
           "pocust": "tes po cust",
           "transdate": "20260313",
           "up": "tes up",
+          //fgdp= P (Percentage), A (Amount)
           "fgdp": "A",
           "dp": "150000",
+          //fgpayment= B (Bank), K (Kas)
+          "nilaitax": 11,
           "fgpayment": "K",
           "jthtempo": 30,
           "detail": [
@@ -36,3 +39,4 @@ settings:
   timeout: 0
   followRedirects: true
   maxRedirects: 5
+  forwardAuthorizationHeader: true

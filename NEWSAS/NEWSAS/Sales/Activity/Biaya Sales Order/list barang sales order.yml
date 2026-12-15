@@ -1,0 +1,23 @@
+info:
+  name: list barang sales order
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{API_URL}}/list-barang-sales-order"
+  body:
+    type: json
+    data: |-
+      {
+        "soid": "SO-1Tech/2002/0001",
+        "itemname" : ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

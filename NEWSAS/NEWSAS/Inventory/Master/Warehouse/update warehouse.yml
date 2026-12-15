@@ -1,0 +1,23 @@
+info:
+  name: update warehouse
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/gudang"
+  body:
+    type: json
+    data: |-
+      {
+          "warehouseid" : "31OO",
+          "warehousename" : "asasas"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

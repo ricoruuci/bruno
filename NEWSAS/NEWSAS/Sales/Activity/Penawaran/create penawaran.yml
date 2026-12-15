@@ -1,0 +1,62 @@
+info:
+  name: create penawaran
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{API_URL}}/penawaran"
+  body:
+    type: json
+    data: |-
+      {
+        "custid": "1tech",
+        "transdate": "20260226",
+        "currid" : "IDR",
+        "custname": "1 Tech",
+        "up": "123",
+        "salesid": "1tech",
+        "salesname": "1 Tech",
+        "telp": "123",
+        "fax": "",
+        "email": "123",
+        "note": "123",
+        "discamount" : 0,
+        "fgtax": "Y",
+        "nilaitax": "11",
+        "fob": "Jakarta",
+        /*
+        fgterm =
+        XHR = X Hari
+        COD = Cash On Delivery
+        CBD = Cash Before Delivery
+        TPH = 30 Hari
+        NSH = Jangan Tampil
+        */
+        "fgterm": "XHR",
+        "fgjaminan": "T",
+        "term": "14",
+        "fgjaminan": "T",
+        "sotax" : "Y",
+        "detail": [
+          {
+            "urut": "1",
+            "itemname": "Service",
+            "note": "PN : ST16000VE002",
+            "qty": "1",
+            "price": "7009009.0090",
+            "upddate": "2024-01-03 10:42:17.000",
+            "upduser": "hanny",
+            "partno": null,
+            "total": "7009009.0090"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

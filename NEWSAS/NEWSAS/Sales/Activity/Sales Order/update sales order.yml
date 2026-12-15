@@ -1,0 +1,44 @@
+info:
+  name: update sales order
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/salesorder"
+  body:
+    type: json
+    data: |-
+      {
+          "soid": "SO2026020062",
+          "custid": "1tech",
+          "salesid": "A002",
+          "transdate": "20260226",
+          "notecustomer": "",
+          "notesales": "",
+          "pocust": "test",
+          "fob": "Jakarta",
+          "nilaitax": 11,
+          "fgtax": "Y",
+          "potbagasi": 0.9,
+          "detail": [
+              {
+                  "itemid": "18.999.026",
+                  "urut": "1",
+                  "itemname": "64P8156 BM-2Gb Dual Port PCi-X Fiber Channel Card",
+                  "qty": 1,
+                  "price": 50000,
+                  "modal": 1000000,
+                  "bagasi": 0,
+                  "note": ""
+              }
+          ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

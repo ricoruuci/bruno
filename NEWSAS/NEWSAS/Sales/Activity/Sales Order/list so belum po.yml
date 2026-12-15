@@ -1,0 +1,24 @@
+info:
+  name: list so belum po
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: "{{API_URL}}/list-so-blm-po"
+  body:
+    type: json
+    data: |-
+      {
+          "transdate": "20260227",
+          "custnamekeyword" : "",
+          "soidkeyword" : ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

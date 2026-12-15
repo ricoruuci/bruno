@@ -1,0 +1,23 @@
+info:
+  name: update otorisasi sales order
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/update-otorisasi"
+  body:
+    type: json
+    data: |-
+      {
+          "soid": "SO-1Tech/2002/0001",
+          "otorisasi": "Y"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
