@@ -10,8 +10,8 @@ http:
     type: json
     data: |-
       {
-          "custid": "DT005",
-          "custname": "test",
+          "custid": "CNZ001",
+          "custname": "ZTT CABLE INDONESIA ",
           "tglgabung" : "20260101",
           "alamat": "test 123 test",
           "contactperson" : "ilham",
@@ -22,7 +22,7 @@ http:
           //kodenitku default = 000000
           "kodenitku" : "000000",
           "salesid": "A003",
-          "limitpiutang": "500000000",
+          "limitpiutang": "100000000",
           "termin": "30",
           //custtype = N = NEW,D = 1TECH, U=MPS
           "custtype": "D",

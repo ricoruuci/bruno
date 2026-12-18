@@ -1,0 +1,49 @@
+info:
+  name: update penjualan aset
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/penjualan-aset"
+  body:
+    type: json
+    data: |-
+      {
+        "saleid": "GA-SALE/2026/0001",
+        "transdate" : "20261217",
+        "taxid" : "",
+        "custid" : "U 001-MAP",
+        "note" : "untuk finance",
+        "nilaitax" : 11,
+        // fgtampilspek = Y,T
+        "fgtampilspek" : "Y",
+        // fgtampilsn = Y,T
+        "fgtampilsn" : "Y",
+        "rekening_piutang": "190000.0002",
+        "rekening_pajak": "150000.0001",
+        "rekening_laba": "222000.0006",
+        "detail" : [
+          {
+            "notaid" : "AMO.250165",
+            "itemid" : "13.999.014",
+            "snid" : "",
+            "harga_jual" : 3333,
+            "harga_beli" : 2193693.6937,
+            "total_penyusutan" : 45701.9520,
+            "nilai_aset_sekarang" : 2147991.7417,
+            "laba_rugi_aset" : -2144658.7417,
+            "rekening_akumulasi" : "160000.0001",
+            "rekening_aset" : "190000.0002",
+            "note" : ""
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

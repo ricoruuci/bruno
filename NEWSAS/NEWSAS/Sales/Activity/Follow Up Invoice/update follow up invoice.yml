@@ -1,0 +1,43 @@
+info:
+  name: update follow up invoice
+  type: http
+  seq: 2
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/update-follow-up-invoice"
+  body:
+    type: json
+    data: |-
+      {
+        "saleid": "1Tech.26.03.0003",
+        /* fgsjmerah = 
+          T (NOT YET RETURNED), 
+          Y (RETURNED), 
+          C (PICKED UP BY CUSTOMER),
+        */
+        "fgsjmerah" : "Y",
+        /* fgfustatus = 
+          FU (FOLLOW UP),
+          NOT (NO RESPONSE), 
+          HAS (RESPONDED), 
+          PYM (PAID),
+        */
+        "fgfustatus" : "HAS",
+        "fu_note1" : "",
+        "fu_note2" : "",
+        "fu_note3" : "",
+        "final_note" : "",
+        "emailcc" : "",
+        "emailbcc" : "",
+        "emailcust" : "",
+        "emailsales" : ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

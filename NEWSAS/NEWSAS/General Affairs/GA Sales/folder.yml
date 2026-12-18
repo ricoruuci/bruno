@@ -1,0 +1,7 @@
+info:
+  name: GA Sales
+  type: folder
+  seq: 7
+
+request:
+  auth: inherit

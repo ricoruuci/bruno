@@ -1,0 +1,23 @@
+info:
+  name: list item purchase order belum purchase
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{API_URL}}/list-item-po-aset-belum-purchase"
+  body:
+    type: json
+    data: |-
+      {
+          "poid": "PO-ASET/2026/0016",
+          "itemnamekeyword" : ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

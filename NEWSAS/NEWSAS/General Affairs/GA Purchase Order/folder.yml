@@ -1,0 +1,7 @@
+info:
+  name: GA Purchase Order
+  type: folder
+  seq: 2
+
+request:
+  auth: inherit

@@ -1,0 +1,28 @@
+info:
+  name: update cia request
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/cia-request"
+  body:
+    type: json
+    data: |-
+      {
+          "ciaid": "PKK/2026/084",
+          "transdate": "20260525",
+          "salesid": "R003",
+          "amount": 5000000,
+          "keterangan" : "",
+          "rekening_piutang": "123000.0001",
+          "rekening_hutang": "123000.0001"           
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

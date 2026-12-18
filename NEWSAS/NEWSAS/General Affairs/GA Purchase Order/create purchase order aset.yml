@@ -1,0 +1,33 @@
+info:
+  name: create purchase order aset
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{API_URL}}/purchase-order-aset"
+  body:
+    type: json
+    data: |-
+      {
+        "transdate" : "20261217",
+        "suppid" : "SC066",
+        "note" : "untuk finance",
+        "nilaitax" : 11,
+        "detail" : [
+          {
+            "itemid" : "13.999.014",
+            "qty" : 1,
+            "price" : 5000000,
+            "note" : ""
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

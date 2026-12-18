@@ -1,0 +1,27 @@
+info:
+  name: update follow up invoice
+  type: http
+  seq: 2
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/update-penagihan-invoice"
+  body:
+    type: json
+    data: |-
+      {
+        "saleid": [
+          "1Tech.26.03.0003",
+          "1Tech.26.03.0029",
+          "SAS.26.03.145"
+        ],
+        "note_penagihan" : "bbb"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

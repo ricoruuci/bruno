@@ -1,0 +1,45 @@
+info:
+  name: update purchase aset
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: "{{API_URL}}/purchase-aset"
+  body:
+    type: json
+    data: |-
+      {
+        "purchaseid": "GA/ASET/2612/0001",
+        "transdate" : "20261217",
+        "taxid" : "",
+        "notaid" : "",
+        "poid" : "PO-ASET/2026/0003",
+        "suppid" : "SC066",
+        "note" : "untuk finance",
+        "nilaitax" : 11,
+        "rekening_aset": "190000.0002",
+        "rekening_pajak": "150000.0001",
+        "rekening_hutang": "222000.0006",
+        "detail" : [
+          {
+            "itemid" : "13.999.014",
+            "qty" : 1,
+            "price" : 5000000,
+            "note" : "",
+            "detail_sn" : [
+              {
+                "snid" : "AAA"
+              }
+            ]
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

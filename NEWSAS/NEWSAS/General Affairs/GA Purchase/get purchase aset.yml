@@ -1,0 +1,32 @@
+info:
+  name: get purchase aset
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{API_URL}}/purchase-aset"
+  body:
+    type: json
+    data: |-
+      {
+          //"poid": "PO-ASET/2026/0017",
+          "dari" : "20260101",
+          "sampai" : "20261231",
+          "purchaseidkeyword" : "",
+          "notaidkeyword" : "",
+          "taxidkeyword" : "",
+          "poidkeyword" : "",
+          "suppidkeyword" : "",
+          "suppnamekeyword" : "",
+          //sortby= old,new
+          "sortby" : "old"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
